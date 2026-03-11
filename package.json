@@ -1,0 +1,23 @@
+{
+  "name": "saga-pattern-ecommerce",
+  "version": "1.0.0",
+  "description": "Saga Pattern implementation for e-commerce checkout workflow",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "keywords": ["saga", "pattern", "ecommerce", "microservice"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.4"
+  }
+}
